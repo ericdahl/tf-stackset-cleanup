@@ -1,5 +1,5 @@
 resource "aws_cloudformation_stack" "example" {
-  name          = "example-lambda-stack"
+  name = "example-lambda-stack"
 
   capabilities = ["CAPABILITY_NAMED_IAM"]
 
