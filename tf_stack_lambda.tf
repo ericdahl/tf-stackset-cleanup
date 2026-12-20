@@ -40,7 +40,7 @@ Resources:
     Properties:
       FunctionName: 'DeleteIAMResourcesLambda'
       Handler: 'index.lambda_handler'
-      Runtime: 'python3.9'
+      Runtime: 'python3.13'
       Role: !GetAtt LambdaExecutionRole.Arn
       Code:
         ZipFile: |
